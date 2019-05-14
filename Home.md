@@ -20,21 +20,27 @@
 ```bash
 .
 ├── assets # static and source files
-│   ├── css # vendor and gulp pre-compiled stylesheets (but not the theme)
-│   │   └── vendor # Unaltered 3rd-party stylesheets 
 │   ├── data # liquid files for compiling the global site search database
-│   ├── downloads # Static files / documents downloadable through links
-│   │   │── Newsletter
-│   │   │   ├── de
-│   │   │   └── en
-│   │   ├── ...
-│   ├── fonts # Fonts (e.g Font Awesome, KaTeX)
-│   ├── img # Images displayed on the website
-│   │   ├── galleries # Image directories used in gallery pages
-│   │   └── ...
-│   └── js
-│       ├── partials # frontend scripts implementing a specific feature
-│       └── vendor # Unaltered 3rd-party scripts
+│   ├── dist # output of gulp / Do not edit manually, will be overwritten
+│   ├── src # sources to be compiled with gulp/jekyll
+│   │   ├── css # Stylesheets to be compiled with Sass
+│   │   └── js
+│   │       └── partials # Javascript partials to be compiled into main.min.js
+│   └── static # Static files (documents, images, ...)
+│       ├── css
+│       │   └── vendor # 3rd-party stylesheets
+│       ├── downloads # Static files / documents downloadable through links
+│       │   │── Newsletter
+│       │   │   ├── de
+│       │   │   └── en
+│       │   └── ...
+│       ├── fonts # fonts (KaTeX, Font Awesome, ...)
+│       ├── icons # Favicons and styling manifests for OS Tiles / Bookmarks
+│       ├── img # Images (Are compressed in-place with gulp)
+│       │   ├── galleries # Image directories used in gallery pages
+│       │   └── ...
+│       └── js
+│           └── vendor # 3rd-party script files
 ├── dashboard # Dashboard git submodule (https://github.com/SmartAQnet/dashboard/tree/embedded-dashboard)
 ├── _data # Liquid data used for page generation (e.g localized strings in components like the calendar)
 │   ├── de
