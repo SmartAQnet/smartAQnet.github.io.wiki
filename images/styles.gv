@@ -1,0 +1,20 @@
+strict digraph {
+    graph [fontname=Helvetica, fontsize=11 ];
+    node [ fontname=Helvetica, fontsize=9];
+    edge [ fontname=Helvetica, fontcolor=red, fontsize=10 ];
+
+    start [label = "Start", shape=box];
+    dashboard [label = "The style applies to an element\nwithin the dashboard", shape=diamond];
+    dashboard_yes [label = "Modify dashboard/content/css/app.css", shape=box];
+    onsite [label = "The style applies to a specific\npage layout or component", shape=diamond];
+    onsite_yes [label = "Modify or add a style in _sass/layout or _sass/includes", shape=box];
+
+    start -> dashboard
+    dashboard -> dashboard_yes [label="yes"]
+    dashboard -> onsite [label="no"]
+    onsite -> onsite_yes [label="yes"]
+
+    { rank = same; dashboard, dashboard_yes }
+    { rank = same; onsite, onsite_yes }
+
+}
