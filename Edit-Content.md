@@ -1,6 +1,7 @@
 - [Write/Add/Modify content](#writeaddmodify-content)
   - [Pages](#pages)
     - [Create a gallery](#create-a-gallery)
+    - [Redirection](#redirection)
   - [Navigation bar entries](#navigation-bar-entries)
   - [Calendar entries](#calendar-entries)
   - [Footer content](#footer-content)
@@ -21,15 +22,32 @@
 Pages are located in the `pages` directory of this website.
 They follow the [automatic localization rules](#Automatic-Localization-for-posts-and-pages).
 
+Most of the time, for a normal page, you want to use `layout: page` in the front matter.
+
 ### Create a gallery
 
 A gallery is a page containing arbitrary content at the top and a masonry image gallery at the bottom.
-An gallery page uses a single directory (preferably a subdirectory in ``)
+An gallery page uses a single directory (preferably a subdirectory in `/assets/static/img/galleries`).
 Add the following to the front matter of a page to turn it into a gallery:
 ```yml
 layout: gallery
-gallery_path: "/assets/img/galleries/XYZ"
+gallery_path: "/assets/static/img/galleries/XYZ"
 ```
+
+### Redirection
+
+A redirection can be created by using the `redirection` layout in combination with a destination in a page's front matter.
+The file that is created by jekyll will redirect the user to the given location.
+For example, a File in `/dashboard/content/index.html` will redirect `domain/dashboard/content` to `domain/en/dashboard#home`:
+
+```yml
+layout: redirection
+destination: /en/dashboard/#/home
+```
+
+The `permalink` option can be used to [specify the source of the redirection](https://jekyllrb.com/docs/permalinks/#front-matter) by setting the location of the generated file.
+
+In most cases this redirection will replace the served page in the browser history and act similarly to a 30X redirection. For further information see the development documentation.
 
 ## Navigation bar entries
 
