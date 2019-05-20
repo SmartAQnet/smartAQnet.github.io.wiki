@@ -148,13 +148,13 @@ Footer content is defined within `_data/XX/footer.yml`
 [o-loc]: #Override-default-behavior
 
 ## variables from the underlying theme / jekyll
-| Name         | Values   | Description                                       | Default | See also...     |
-| ------------ | -------- | ------------------------------------------------- | ------- | --------------- |
-| title        | [String] | Displayed in header and part of the title tag     | Nil     | -               |
-| subtitle     | [String] | Displayed below title in header                   | Nil     | -               |
-| gallery_path | [String] | Path to directory with image files                | Nil     | Galleries #TODO |
-| author       | [String] | Displayed in posts                                | Nil     | -               |
-| feature-img  | [String] | Path of the image that appears in the page header | Nil     | -               |
+| Name         | Values   | Description                                       | Default | See also...                    |
+| ------------ | -------- | ------------------------------------------------- | ------- | ------------------------------ |
+| title        | [String] | Displayed in header and part of the title tag     | Nil     | -                              |
+| subtitle     | [String] | Displayed below title in header                   | Nil     | -                              |
+| gallery_path | [String] | Path to directory with image files                | Nil     | [Galleries](#create-a-gallery) |
+| author       | [String] | Displayed in posts                                | Nil     | -                              |
+| feature-img  | [String] | Path of the image that appears in the page header | Nil     | -                              |
 
 
 
