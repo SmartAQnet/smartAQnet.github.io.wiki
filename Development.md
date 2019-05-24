@@ -95,7 +95,14 @@ The dashboard is an AngularJS (**== Angular 1.XX, not to be confused with Angula
 
 The dashboard is a git submodule from https://github.com/SmartAQnet/dashboard. The `embedded-dashboard` branch is used for the websites dashboard.
 
-The dashboard consists of a jekyll page in `pages/en/dashboard/dashboard.html` which loads all the dashboards views and controllers (and is also responsible for the top navigation menu) and the dashboard (`dashboard/`) itself. All views, controllers and stylesheets are found in this directory.
+~~The dashboard consists of a jekyll page in `pages/en/dashboard/dashboard.html` which loads all the dashboards views and controllers (and is also responsible for the top navigation menu) and the dashboard (`dashboard/`) itself.~~
+
+The Dashboard is located in `dashboard/`. The main page `dashboard/content/index.html` is a jekyll page that includes all AngularJS controllers.
+Since its permalink is set to `/en/dashboard/`, the dashboard is available as `host.xy/en/dashboard/` despite not being in the `pages` subfolder.
+
+Two files, `redirect-to-jekyll-post.html` and `redirect-slash.html` are used to redirect `host.xy/dashboard/content` and `host.xy/en/dashboard` to `host.xy/en/dashboard/`.
+
+All views, controllers and stylesheets are found in this directory.
 
 # Start the development server
 
